@@ -9,7 +9,7 @@ public class EmployeeServiceTests
     {
         var service = new EmployeeService();
         var created = service.Create(new EmployeeRequest("Asha", "IT"));
-        Assert.Equal("Asa", service.Get(created.Id)?.Name);
+        Assert.Equal("Asha", service.Get(created.Id)?.Name);
     }
     [Fact]
     public void Update_ChangesDepartment()
