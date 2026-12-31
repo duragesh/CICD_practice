@@ -11,7 +11,7 @@ env:
   Solution: 'EmployeeManagement.sln'
   API_project: 'EmployeeManagement.API/EmployeeManagement.API.csproj'
 
-Jobs:
+jobs:
   build_and test:
     runs-on: ubuntu-latest
     
