@@ -1,0 +1,36 @@
+name: EmployeeManagement CI
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+env:
+  DOTNET_VERSION: '8.0.x'
+  Solution: 'EmployeeManagement.sln'
+  API_project: 'EmployeeManagement.API/EmployeeManagement.API.csproj'
+
+Jobs:
+  build_and test:
+    runs-on: ubuntu-latest
+    
+    steps:
+      - name: checkout Code 
+        uses: actions/checkout@v3
+
+      - name: setup .NET
+        uses: actions/setup-dotnet@v3
+        with:
+          dotnet-version: ${{ env.DOTNET_VERSION }}
+      # restore dependencies
+      - name: Restore dependencies
+        run: dotnet restore ${{env.Solution}}
+
+      # build
+      - name: Build Solution
+        run: dotnet build ${{env.solution}} --configuration Release --no-restore
+
+      # run tests
+      - name: run tests
+        run: dotnet test ${{env.solution}} --configuration Release --no-build 
