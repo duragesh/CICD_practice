@@ -1,0 +1,23 @@
+trigger:
+- main
+pr:
+- main
+pool:
+  vmImage: ubuntu-latest
+steps:
+- task: UseDotNet@2
+  inputs:
+    packageType: sdk
+    version: 8.0.x
+- script: dotnet restore tests/EmployeeManagement.Tests/EmployeeManagement.Tests.csproj
+  displayName: Restore
+- script: dotnet build tests/EmployeeManagement.Tests/EmployeeManagement.Tests.csproj --configuration Release --no-restore
+  displayName: Build
+- script: dotnet test tests/EmployeeManagement.Tests/EmployeeManagement.Tests.csproj --configuration Release --no-build
+  displayName: Test
+- script: dotnet publish src/EmployeeManagement.Api/EmployeeManagement.Api.csproj -c Release -o $(Build.ArtifactStagingDirectory)/app
+  displayName: Publish
+- task: PublishBuildArtifacts@1
+  inputs:
+    PathtoPublish: $(Build.ArtifactStagingDirectory)/app
+    ArtifactName: employee-api

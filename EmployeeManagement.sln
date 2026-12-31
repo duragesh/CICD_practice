@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EmployeeManagement.Api", "src\EmployeeManagement.Api\EmployeeManagement.Api.csproj", "{A2B340C4-5B39-4F86-8D5E-116BC44D9301}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EmployeeManagement.Tests", "tests\EmployeeManagement.Tests\EmployeeManagement.Tests.csproj", "{C3C9916F-25B5-4EA0-A1E9-6936A33ED207}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A2B340C4-5B39-4F86-8D5E-116BC44D9301}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A2B340C4-5B39-4F86-8D5E-116BC44D9301}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A2B340C4-5B39-4F86-8D5E-116BC44D9301}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A2B340C4-5B39-4F86-8D5E-116BC44D9301}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C3C9916F-25B5-4EA0-A1E9-6936A33ED207}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C3C9916F-25B5-4EA0-A1E9-6936A33ED207}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C3C9916F-25B5-4EA0-A1E9-6936A33ED207}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C3C9916F-25B5-4EA0-A1E9-6936A33ED207}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
